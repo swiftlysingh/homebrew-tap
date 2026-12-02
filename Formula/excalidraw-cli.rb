@@ -1,8 +1,8 @@
 class ExcalidrawCli < Formula
   desc "CLI for creating Excalidraw flowcharts programmatically"
   homepage "https://github.com/swiftlysingh/excalidraw-cli"
-  url "https://registry.npmjs.org/@swiftlysingh/excalidraw-cli/-/excalidraw-cli-1.5.1.tgz"
-  sha256 "7b2c639202a289e018ce5b26b7d30a7fce01b0bcd17ca001cea3154fdd332a10"
+  url "https://registry.npmjs.org/@swiftlysingh/excalidraw-cli/-/excalidraw-cli-1.6.0.tgz"
+  sha256 "aace3dcb7980738bb75ef76f50af4b7a6b2e756afd280a407a24a6a09bb049cb"
   license "MIT"
 
   depends_on "node"
